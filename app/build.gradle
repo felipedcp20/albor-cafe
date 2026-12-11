@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'co.albor.cafe'
+ compileSdk 34
+ defaultConfig { applicationId 'co.albor.cafe'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+ signingConfigs { debug { storeFile file('albor-debug.jks'); storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
